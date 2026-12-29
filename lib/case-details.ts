@@ -282,7 +282,7 @@ export const caseDetails: Record<string, CaseDetail> = {
       ],
     },
     outcome: [
-      { pre: "Secured a ", highlight: "six-figure", post: " multi-year investment secured behind a fully validated service concept in a new market" },
+      { pre: "Secured a ", highlight: "six-figure", post: " multi-year investment behind a fully validated service concept in a new market" },
       { pre: "Defined a north star vision with projected ten-year revenue potential approaching ", highlight: "$150M", post: "" },
       { pre: "Compressed time-to-alignment ", highlight: "from months to weeks", post: " across five business units" },
     ],

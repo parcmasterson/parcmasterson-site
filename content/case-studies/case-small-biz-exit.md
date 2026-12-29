@@ -35,6 +35,6 @@ I led the team through the research beat that resolved the central uncertainty a
 
 ## Outcome
 
-- Secured a *six-figure* multi-year investment secured behind a fully validated service concept in a new market
+- Secured a *six-figure* multi-year investment behind a fully validated service concept in a new market
 - Defined a north star vision with projected ten-year revenue potential approaching *$150M*
 - Compressed time-to-alignment *from months to weeks* across five business units
