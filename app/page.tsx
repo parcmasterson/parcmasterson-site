@@ -130,19 +130,22 @@ export default function Home() {
           <div className="md:col-start-1 md:row-start-2">
             <div className="space-y-5 max-w-[60ch]">
               <p className="text-ground text-base leading-[1.75]">
-                I&rsquo;m a design leader who builds service design practices
-                inside complex organizations to design, operate, and deliver
-                intelligent services that hold up over time. First at Signal
-                Theory, where I founded the Innovation &amp; Experience
-                practice from the ground up and wove it into a 150-person
-                agency. I&rsquo;ve been doing a version of it ever since at
-                Harmonic Design, across engagements ranging from a
-                100-year-old Fortune 500 insurer to a global airline. None of
-                it started with a clear mandate. All of it ended with
-                investment secured, business units aligned, and something
-                real running in market. I don&rsquo;t advise from outside. I
-                operate as a player-coach, co-creating the practice and the
-                methods with the people who sustain the work after
+                I&rsquo;m a design leader with over 20 years
+                of experience who creates intelligent
+                experiences and builds the teams to manage and
+                sustain them. First at Signal Theory, where I
+                founded the Innovation &amp; Experience
+                practice from the ground up and wove it into a
+                150-person agency. I&rsquo;ve been doing a
+                version of it ever since at Harmonic Design,
+                with engagements across insurance,
+                transportation, hospitality, and SaaS. None of
+                it started with a clear mandate. The work has
+                led to new investment, aligned business units,
+                and services launched. I don&rsquo;t advise
+                from outside. I operate as a player-coach,
+                co-creating the practice and the methods with
+                the people who carry the work on after
                 I&rsquo;m gone.
               </p>
             </div>
