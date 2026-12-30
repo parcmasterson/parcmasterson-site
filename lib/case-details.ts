@@ -248,36 +248,36 @@ export const caseDetails: Record<string, CaseDetail> = {
 
   "small-biz-exit": {
     situation: [
-      "A large regional insurer launched its second innovation effort, and first in a transformational new market: designing a service for small business owners navigating the exit or transition of their business.",
-      "Decades of insuring small business owners had convinced the insurer it understood them well enough to design for this moment, reinforced by watching its own independent agent base, small business owners themselves, age toward their own exits.",
+      "A large regional insurer set out to enter a new market with a service for small business owners planning to exit or hand off their business.",
+      "Decades of insuring these owners had convinced the insurer it understood them well enough to design it. Watching its own independent agents, small business owners themselves, age toward their exits added urgency to the effort.",
     ],
     complication: {
-      intro: "The agent relationship gave the insurer commercial proximity, not experiential knowledge.",
+      intro: "The initial concept bet on going direct to owners through agents, but owners lacked the time and resources to plan their own exit.",
       blocks: [
         {
           lead: "The gap.",
-          body: "Small business owners at the exit moment were being served by an entirely different ecosystem: lawyers, accountants, fractional executives, and specialized advisors. The insurer had no visibility into it.",
+          body: "An entire ecosystem of advisors already served small business owners: lawyers, accountants, fractional executives and even exit specialists. Insurance agents weren't best suited to help an owner consider an exit.",
         },
         {
           lead: "The competitive opening.",
-          body: "Business brokers were the incumbent solution, but they came in late and captured a disproportionate share of exit proceeds, the opportunity the insurer was positioned to take.",
+          body: "Business brokers were the incumbent solution, but they came in late and captured a disproportionate share of exit proceeds. That was the key opening for the service.",
         },
       ],
     },
     action: {
-      intro: "I led the team through the research beat that resolved the central uncertainty and pointed the service model toward advisors rather than owners.",
+      intro: "I led the team into the owners' advisor network and redesigned the service to work through it.",
       blocks: [
         {
           lead: "Kept it on track.",
-          body: "Spun up the advisor research beat and refactored the delivery plan around it, absorbing the detour without adding meaningful time or cost. Framed its value to executive sponsors along the way to hold their confidence and keep investment intact.",
+          body: "I showed executive sponsors the market opportunity brokers held, and why we needed to understand advisors before going after it. That kept their confidence and investment. I then spun up targeted research and reworked the plan to absorb it without adding meaningful time or cost.",
         },
         {
           lead: "Redirected the model.",
-          body: "Integrated the service into the existing advisor ecosystem, anchoring on the business's value over time rather than the moment of exit. That let owners work toward what actually mattered to them, long before any decision to sell, crystallized into a north star vision for the service.",
+          body: "I brought exit advisors onto the team and led co-creation workshops to rebuild the service around owners' existing relationships with accountants, lawyers and exit specialists. That shifted the focus from the moment of sale to the business's value over time, so owners could work toward what mattered to them long before deciding to exit. I partnered with the product owner to define the business model, then defined core features and capabilities.",
         },
         {
           lead: "Proved it in market.",
-          body: "Co-created a minimum viable service with exit advisors and tested it with their small business owner clients. The valuation-led approach built trust early, oriented owners toward the value they wanted before selling, and blocked out brokers before they ever entered the picture.",
+          body: "I led the team through working sessions to back-cast to a minimum viable service that advisors tested with their clients. We created journey maps and service blueprints for both the north star and market tests, which aligned departments and stakeholders far faster than earlier efforts and gave the teams one plan to build and test from. The test validated that leading with valuation built trust early and got owners working on value before a broker appeared, giving sponsors the confidence to invest further.",
         },
       ],
     },
